@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w>
+  <image x="0" y="0" width="1" height="1" stretch="1"/>
+  <btn_credits x="180.48" y="598.1867" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_war</text></label>
+  </btn_credits>
+  <btn_load x="405.12" y="598.1867" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_load</text></label>
+  </btn_load>
+  <btn_faction_editor x="629.76" y="598.1867" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_factions</text></label>
+  </btn_faction_editor>
+  <btn_achievements x="180.48" y="652.8" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_medal</text></label>
+  </btn_achievements>
+  <btn_options x="405.12" y="652.8" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_options</text></label>
+  </btn_options>
+  <btn_quit x="629.76" y="652.8" width="213.76" height="52.9067">
+    <label x="46.08" y="0" width="153.6" height="52.9067"><text font="dossier_gwd_menu_village_label" r="237" g="220" b="192" align="l" vert_align="c" complex_mode="0">st_gwd_menu_village_exit</text></label>
+  </btn_quit>
+</w>
